@@ -1499,5 +1499,127 @@
     "Einwurf-Einschreiben + Kopie"
    ]
   }
+ },
+ {
+  "id": "pin-101",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "CO2-Kosten aufteilen: Wie viel zahlt der Vermieter?",
+  "description": "Seit 2023 teilen Vermieter und Mieter die CO2-Kosten der Heizung. Maßstab ist der CO2-Ausstoß des Hauses je Quadratmeter und Jahr: von 0 % für den Vermieter (unter 12 kg) bis 95 % (ab 52 kg). Stufenmodell und Rechenweg im Ratgeber.",
+  "link": "co2-kosten-aufteilen.html#stufenmodell",
+  "image": "pins/pin-101.jpg",
+  "date": "2026-12-15T04:00:00",
+  "pin": {
+   "h1": "CO2-Kosten aufteilen",
+   "h2": "0 bis 95 % für den Vermieter",
+   "sub": "Stufenmodell · Rechenweg · Pflichtangaben"
+  }
+ },
+ {
+  "id": "pin-102",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Das CO2-Stufenmodell auf einen Blick",
+  "description": "10 Stufen nach kg CO2 je m² Wohnfläche und Jahr: Unter 12 kg trägt der Mieter alles, bei 22 bis unter 27 kg zahlt der Vermieter 30 %, bei 32 bis unter 37 kg die Hälfte, ab 52 kg 95 %. Die vollständige Tabelle nach dem CO2-Kostenaufteilungsgesetz im Ratgeber.",
+  "link": "co2-kosten-aufteilen.html#stufenmodell",
+  "image": "pins/pin-102.jpg",
+  "date": "2026-12-16T04:00:00",
+  "pin": {
+   "h1": "CO2-Stufenmodell",
+   "h2": "Vermieteranteil nach kg CO2 je m²",
+   "style": "list",
+   "items": [
+    "unter 12 kg: 0 %",
+    "22 bis unter 27 kg: 30 %",
+    "32 bis unter 37 kg: 50 %",
+    "52 kg und mehr: 95 %"
+   ]
+  }
+ },
+ {
+  "id": "pin-103",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "CO2-Anteil berechnen: Beispiel Dreifamilienhaus",
+  "description": "6.000 kg CO2 laut Gasrechnung, 240 m² Wohnfläche = 25,0 kg je m² und Jahr = Stufe 4. Von 330 € CO2-Kosten trägt der Vermieter 30 %, also 99 €. Diese 99 € zieht er vorab von den Heizkosten ab. Schritt für Schritt im Ratgeber.",
+  "link": "co2-kosten-aufteilen.html#beispiel",
+  "image": "pins/pin-103.jpg",
+  "date": "2026-12-17T04:00:00",
+  "pin": {
+   "h1": "CO2-Anteil berechnen",
+   "h2": "Beispiel mit 240 m² Wohnfläche",
+   "style": "list",
+   "items": [
+    "6.000 kg ÷ 240 m² = 25,0 kg",
+    "Stufe 4: Vermieter 30 %",
+    "30 % von 330 € = 99 €",
+    "99 € vorab abziehen"
+   ]
+  }
+ },
+ {
+  "id": "pin-104",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Fehlt die CO2-Aufteilung, darf der Mieter 3 % kürzen",
+  "description": "In der Heizkostenabrechnung müssen der CO2-Anteil des Mieters, die Einstufung des Gebäudes oder der Wohnung und die Berechnungsgrundlagen stehen. Fehlt das, darf der Mieter seinen Heizkostenanteil um 3 % kürzen (§ 7 Abs. 4 CO2KostAufG). Was genau rein muss, im Ratgeber.",
+  "link": "co2-kosten-aufteilen.html#abrechnung",
+  "image": "pins/pin-104.jpg",
+  "date": "2026-12-18T04:00:00",
+  "pin": {
+   "h1": "3 % Kürzung",
+   "h2": "wenn die CO2-Angaben fehlen",
+   "sub": "Diese 3 Angaben müssen rein:",
+   "style": "list",
+   "items": [
+    "Anteil des Mieters",
+    "Einstufung von Gebäude/Wohnung",
+    "Berechnungsgrundlagen"
+   ]
+  }
+ },
+ {
+  "id": "pin-105",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "CO2-Stufe: Eine Nachkommastelle kann entscheiden",
+  "description": "Der CO2-Ausstoß je m² wird auf eine Nachkommastelle gerundet. 26,958 kg werden zu 27,0 kg – und damit Stufe 5 statt 4: Der Vermieteranteil steigt von 30 auf 40 %. Darauf sollten Sie beim Rechnen achten. Mehr im Ratgeber.",
+  "link": "co2-kosten-aufteilen.html#beispiel",
+  "image": "pins/pin-105.jpg",
+  "date": "2026-12-19T04:00:00",
+  "pin": {
+   "h1": "Vorsicht beim Runden",
+   "h2": "26,958 kg werden 27,0 kg",
+   "sub": "Stufe 5 statt 4: 40 % statt 30 %"
+  }
+ },
+ {
+  "id": "pin-106",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Gasetagenheizung: CO2-Erstattung für den Mieter",
+  "description": "Hat der Mieter selbst den Gasvertrag, verlangt er den Vermieteranteil an den CO2-Kosten – in Textform und innerhalb von zwölf Monaten nach der Rechnung des Versorgers. Der Vermieter verrechnet ihn bei Vorauszahlungen mit der nächsten Betriebskostenabrechnung, sonst zahlt er spätestens zwölf Monate nach der Mitteilung. Details im Ratgeber.",
+  "link": "co2-kosten-aufteilen.html#gasetage",
+  "image": "pins/pin-106.jpg",
+  "date": "2026-12-20T04:00:00",
+  "pin": {
+   "h1": "Mieter mit Gasetagenheizung",
+   "h2": "So läuft die CO2-Erstattung",
+   "sub": "Textform · 12 Monate · Verrechnung"
+  }
+ },
+ {
+  "id": "pin-107",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Checkliste: CO2-Kosten in der Heizkostenabrechnung",
+  "description": "Rechnung prüfen, CO2-Ausstoß und CO2-Kosten herausschreiben, durch die Wohnfläche des Gebäudes teilen, auf eine Nachkommastelle runden, Stufe ablesen, Vermieteranteil vorab abziehen und alles in der Abrechnung ausweisen. Die vollständige Checkliste im Ratgeber.",
+  "link": "co2-kosten-aufteilen.html#checkliste",
+  "image": "pins/pin-107.jpg",
+  "date": "2026-12-21T04:00:00",
+  "pin": {
+   "h1": "CO2-Kosten",
+   "h2": "Checkliste für die Abrechnung",
+   "style": "list",
+   "items": [
+    "kg CO2 und € von der Rechnung",
+    "Durch Wohnfläche des Hauses teilen",
+    "Runden, Stufe ablesen",
+    "Ausweisen in der Abrechnung"
+   ]
+  }
  }
 ]

@@ -215,7 +215,8 @@
         "abrechnungsfrist-rechner",
         "heizkosten-rechner",
         "grundsteuer-umlegen",
-        "nebenkosten-vorauszahlung-anpassen"
+        "nebenkosten-vorauszahlung-anpassen",
+        "co2-kosten-aufteilen"
       ],
       "photo": "heizung",
       "photo_caption": "Betriebskosten, Heizung und Warmwasser – einmal im Jahr, für jede Wohnung einzeln."
@@ -773,6 +774,7 @@
     "kaution": "schluessel",
     "uebergabe": "uebergabe",
     "heiz": "heizung",
+    "co2": "heizung",
     "nebenkosten": "haus",
     "anlage-v": "haus",
     "indexmiete": "haus",
