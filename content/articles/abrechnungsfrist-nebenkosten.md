@@ -2,7 +2,7 @@
 title: Abrechnungsfrist der Nebenkostenabrechnung – bis wann muss sie beim Mieter sein?
 description: Abrechnungsfrist und Einwendungsfrist nach § 556 BGB einfach erklärt: 12 Monate, Zugang statt Absenden, was bei Verspätung gilt – mit Beispielen und Rechner.
 date: 2026-10-30
-updated: 2026-11-25
+updated: 2026-12-14
 seo_title: "Abrechnungsfrist Nebenkosten: Bis wann muss sie da sein?"
 eyebrow: Ratgeber · Stand 2026
 answer: Die Nebenkostenabrechnung muss dem Mieter **spätestens 12 Monate nach Ende des Abrechnungszeitraums zugehen** – für das Kalenderjahr 2025 also bis zum 31.12.2026. Kommt sie später, können Sie in der Regel keine Nachzahlung mehr verlangen; ein Guthaben müssen Sie trotzdem auszahlen.
@@ -72,7 +72,7 @@ Auch der Mieter hat eine Frist: Einwendungen gegen die Abrechnung muss er **spä
 
 **Beispiel:** Die Abrechnung 2025 geht dem Mieter am 15.03.2026 zu. Nach verbreiteter Berechnung endet die Einwendungsfrist am 15.03.2027; teilweise wird auf das Monatsende abgestellt, also den 31.03.2027. Gehen Sie vorsichtshalber vom späteren Datum aus.
 
-Weisen Sie im Abrechnungsschreiben auf diese Frist hin – das ist nicht vorgeschrieben, schafft aber Klarheit. Auf Verlangen müssen Sie dem Mieter Einsicht in die Belege geben; Sie dürfen sie auch elektronisch bereitstellen (§ 556 Abs. 4 BGB).
+Weisen Sie im Abrechnungsschreiben auf diese Frist hin – das ist nicht vorgeschrieben, schafft aber Klarheit. Auf Verlangen müssen Sie dem Mieter Einsicht in die Belege geben; Sie dürfen sie auch elektronisch bereitstellen (§ 556 Abs. 4 BGB). Wie Sie mit einem Widerspruch umgehen, erklärt der Ratgeber [Mieter widerspricht der Nebenkostenabrechnung](nebenkostenabrechnung-widerspruch-mieter.html).
 
 ## Zahlungsfrist für Nachzahlungen {#zahlungsfrist}
 

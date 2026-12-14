@@ -1621,5 +1621,110 @@
     "Ausweisen in der Abrechnung"
    ]
   }
+ },
+ {
+  "id": "pin-108",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Mieter widerspricht der Nebenkostenabrechnung – was tun?",
+  "description": "Kommt ein Widerspruch gegen die Nebenkostenabrechnung, prüfen Sie zuerst die Frist: Der Mieter hat 12 Monate ab Zugang. Verlangt er Belegeinsicht, müssen Sie sie gewähren – auch per E-Mail. Berechtigte Fehler korrigieren Sie. So gehen Vermieter Schritt für Schritt vor.",
+  "link": "nebenkostenabrechnung-widerspruch-mieter.html#pruefen",
+  "image": "pins/pin-108.jpg",
+  "date": "2026-12-22T04:00:00",
+  "pin": {
+   "h1": "Mieter widerspricht?",
+   "h2": "So reagieren Vermieter richtig",
+   "sub": "Die wichtigsten Schritte:",
+   "style": "list",
+   "items": [
+    "Einwendungsfrist prüfen",
+    "Belegeinsicht anbieten",
+    "Position nachrechnen",
+    "Korrektur in Textform"
+   ]
+  }
+ },
+ {
+  "id": "pin-109",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Einwendungsfrist: 12 Monate ab Zugang der Abrechnung",
+  "description": "Einwendungen gegen die Nebenkostenabrechnung muss der Mieter spätestens bis zum Ablauf des zwölften Monats nach Zugang mitteilen (§ 556 Abs. 3 BGB). Danach sind sie ausgeschlossen – nach dem BGH auch bei grundsätzlich umlagefähigen, aber nicht vereinbarten Kostenarten –, außer er hat die Verspätung nicht zu vertreten. Mehr im Ratgeber.",
+  "link": "nebenkostenabrechnung-widerspruch-mieter.html#frist",
+  "image": "pins/pin-109.jpg",
+  "date": "2026-12-23T04:00:00",
+  "pin": {
+   "h1": "12 Monate",
+   "h2": "hat der Mieter für Einwendungen",
+   "sub": "ab Zugang der Abrechnung · § 556 Abs. 3 BGB"
+  }
+ },
+ {
+  "id": "pin-110",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Belegeinsicht: Darf ich die Belege per E-Mail schicken?",
+  "description": "Ja. Seit dem 1.1.2025 dürfen Vermieter die Belege zur Nebenkostenabrechnung elektronisch bereitstellen, etwa als Scan per E-Mail (§ 556 Abs. 4 BGB). Wer Papierbelege vorlegt, zeigt grundsätzlich die Originale. Was der Mieter alles sehen darf, lesen Sie im Ratgeber.",
+  "link": "nebenkostenabrechnung-widerspruch-mieter.html#belegeinsicht",
+  "image": "pins/pin-110.jpg",
+  "date": "2026-12-24T04:00:00",
+  "pin": {
+   "h1": "Belege mailen?",
+   "h2": "Ja – seit 2025 erlaubt",
+   "sub": "§ 556 Abs. 4 BGB · sonst grundsätzlich Originale"
+  }
+ },
+ {
+  "id": "pin-111",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Keine Belegeinsicht – vorerst keine Nachzahlung",
+  "description": "Verlangt der Mieter Einsicht in die Belege und bekommt sie nicht, muss er die Nachzahlung aus der Nebenkostenabrechnung vorerst nicht zahlen (BGH, VIII ZR 189/17). Gewähren Sie die Einsicht deshalb zügig – vor Ort oder per E-Mail. Mehr im Ratgeber.",
+  "link": "nebenkostenabrechnung-widerspruch-mieter.html#zahlung",
+  "image": "pins/pin-111.jpg",
+  "date": "2026-12-25T04:00:00",
+  "pin": {
+   "h1": "Keine Belegeinsicht?",
+   "h2": "Dann vorerst keine Nachzahlung",
+   "sub": "BGH, VIII ZR 189/17 – Einsicht zügig ermöglichen"
+  }
+ },
+ {
+  "id": "pin-112",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Heizkosten: Der Mieter darf die Werte der Nachbarn sehen",
+  "description": "Bei der Belegeinsicht darf der Mieter auch die Einzelverbrauchswerte der anderen Mieter einsehen, etwa um die Heizkostenverteilung zu prüfen – ein besonderes Interesse muss er nicht darlegen (BGH, VIII ZR 189/17). Halten Sie die Ableseprotokolle bereit. Mehr im Ratgeber.",
+  "link": "nebenkostenabrechnung-widerspruch-mieter.html#belegeinsicht",
+  "image": "pins/pin-112.jpg",
+  "date": "2026-12-26T04:00:00",
+  "pin": {
+   "h1": "Verbrauch der Nachbarn",
+   "h2": "darf der Mieter einsehen",
+   "sub": "Heizkosten prüfen · ohne besonderen Grund"
+  }
+ },
+ {
+  "id": "pin-113",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Guthaben schon ausgezahlt? Korrektur ist trotzdem möglich",
+  "description": "Eine vorbehaltlose Zahlung oder Guthabenauszahlung ist kein Schuldanerkenntnis (BGH, VIII ZR 296/09). Zulasten des Mieters korrigieren dürfen Sie aber nur, solange Ihre Abrechnungsfrist läuft – also bis 12 Monate nach Ende des Abrechnungszeitraums, außer Sie haben die Verspätung nicht zu vertreten. Zugunsten des Mieters jederzeit. Mehr im Ratgeber.",
+  "link": "nebenkostenabrechnung-widerspruch-mieter.html#korrektur",
+  "image": "pins/pin-113.jpg",
+  "date": "2026-12-27T04:00:00",
+  "pin": {
+   "h1": "Abrechnung korrigieren",
+   "h2": "Was nach Auszahlung noch geht",
+   "sub": "Zulasten des Mieters nur innerhalb der Abrechnungsfrist"
+  }
+ },
+ {
+  "id": "pin-114",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Reparaturen in der Hausmeisterrechnung? Nicht umlagefähig",
+  "description": "Hauswartkosten dürfen Sie nur umlegen, soweit sie nicht Reparaturen, Instandhaltung oder Verwaltung betreffen (§ 1 Abs. 2, § 2 Nr. 14 BetrKV). Beispiel: 240 € Reparaturen bei 85 von 230 m² – die Nachzahlung sinkt um 88,70 €. Rechenweg im Ratgeber.",
+  "link": "nebenkostenabrechnung-widerspruch-mieter.html#beispiel",
+  "image": "pins/pin-114.jpg",
+  "date": "2026-12-28T04:00:00",
+  "pin": {
+   "h1": "Reparatur beim Hauswart?",
+   "h2": "Nicht umlagefähig",
+   "sub": "Beispiel: Nachzahlung 186,40 € → 97,70 €"
+  }
  }
 ]

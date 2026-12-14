@@ -2,13 +2,13 @@
 title: Indexmiete erhöhen – Berechnung, Erklärung und Fristen
 description: Indexmiete erhöhen nach § 557b BGB: Rechenformel mit VPI-Monatswerten, Beispiel, Inhalt der Erklärung, Jahresfrist, Termin und geplante Deckelung.
 date: 2026-11-09
-updated: 2026-11-30
+updated: 2026-12-14
 seo_title: "Indexmiete erhöhen: Berechnung, Erklärung, Fristen"
-eyebrow: Ratgeber · Stand November 2026
+eyebrow: Ratgeber · Stand Dezember 2026
 cta_product: mieterhoehung
 answer: Bei einer Indexmiete ändert sich die Nettokaltmiete **im selben Verhältnis wie der Verbraucherpreisindex**. Sie erhöhen sie mit einer **Erklärung in Textform**, die den alten und den neuen Indexstand sowie die neue Miete oder den Erhöhungsbetrag nennt; eine Zustimmung des Mieters brauchen Sie nicht. Die neue Miete gilt **ab Beginn des übernächsten Monats** nach Zugang – frühestens **ein Jahr nach der letzten Mietänderung** (§ 557b BGB).
 card_text: Neue Miete = Miete × neuer Index ÷ alter Index. Was in die Erklärung gehört, ab wann die neue Miete gilt und was die geplante Deckelung ändern würde.
-llms: Indexmiete erhöhen (§ 557b BGB) – nur Nettokaltmiete, VPI Deutschland Monatswert Basis 2020 = 100 (September 2025 122,6, September 2026 126,6, Oktober 2026 126,4), neue Miete = Miete × Index neu ÷ Index alt (prozentuale Änderung, nicht Punkte), Erklärung in Textform mit Indexänderung und neuer Miete oder Erhöhungsbetrag (Prozent nicht nötig, BGH VIII ZR 291/16), keine Zustimmung, kein Sonderkündigungsrecht, Miete jeweils mindestens ein Jahr unverändert (Erklärung nach herrschender Meinung schon vorher möglich, wirkt frühestens nach Ablauf des Jahres), Zahlung ab Beginn des übernächsten Monats nach Zugang, Bagatellklausel (BGH VIII ZR 42/20), keine Erhöhung nach § 558, Modernisierung nur bei nicht zu vertretenden Maßnahmen oder Heizungstausch nach § 555b Nr. 1a; Beispiel 650 € → 671,20 € ab 01.01.2027; geplante Deckelung (Gesetzentwurf Drs. 21/6807, Stand 30.11.2026 nicht beschlossen): in Verordnungsgebieten zählt der Teil einer Jahressteigerung über 3 % nur zur Hälfte.
+llms: Indexmiete erhöhen (§ 557b BGB) – nur Nettokaltmiete, VPI Deutschland Monatswert Basis 2020 = 100 (September 2025 122,6, September 2026 126,6, Oktober 2026 126,5, November 2026 125,9), neue Miete = Miete × Index neu ÷ Index alt (prozentuale Änderung, nicht Punkte), Erklärung in Textform mit Indexänderung und neuer Miete oder Erhöhungsbetrag (Prozent nicht nötig, BGH VIII ZR 291/16), keine Zustimmung, kein Sonderkündigungsrecht, Miete jeweils mindestens ein Jahr unverändert (Erklärung nach herrschender Meinung schon vorher möglich, wirkt frühestens nach Ablauf des Jahres), Zahlung ab Beginn des übernächsten Monats nach Zugang, Bagatellklausel (BGH VIII ZR 42/20), keine Erhöhung nach § 558, Modernisierung nur bei nicht zu vertretenden Maßnahmen oder Heizungstausch nach § 555b Nr. 1a; Beispiel 650 € → 671,20 € ab 01.01.2027; geplante Deckelung (Gesetzentwurf Drs. 21/6807, Stand 14.12.2026 nicht beschlossen): in Verordnungsgebieten zählt der Teil einer Jahressteigerung über 3 % nur zur Hälfte.
 faq:
   - q: Muss der Mieter einer Indexmieterhöhung zustimmen?
     a: Nein. Bei einer wirksam vereinbarten Indexmiete ändert Ihre Erklärung in Textform die Miete (§ 557b Abs. 3 BGB). Anders als bei der Erhöhung auf die ortsübliche Vergleichsmiete gibt es weder eine Zustimmungsfrist noch ein Sonderkündigungsrecht des Mieters (§ 561 BGB gilt nur für Erhöhungen nach §§ 558 und 559 BGB).
@@ -33,8 +33,10 @@ sources:
     url: https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html
   - title: Statistisches Bundesamt – Pressemitteilung Nr. 364 vom 13.10.2026 (Inflationsrate September 2026 +3,3 %)
     url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html
-  - title: Statistisches Bundesamt – Pressemitteilung Nr. 392 vom 11.11.2026 (Inflationsrate Oktober 2026 +2,8 %)
+  - title: Statistisches Bundesamt – Pressemitteilung Nr. 392 vom 11.11.2026, korrigiert am 17.11.2026 (Inflationsrate Oktober 2026 +2,8 %)
     url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html
+  - title: Statistisches Bundesamt – Pressemitteilung Nr. 429 vom 10.12.2026 (Inflationsrate November 2026 +2,6 %)
+    url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html
   - title: BGH, Urteil vom 22.11.2017, VIII ZR 291/16 – Erklärung ohne Prozentangabe wirksam (iww.de)
     url: https://www.iww.de/fmp/quellenmaterial/id/198625
   - title: BGH, Urteil vom 26.05.2021, VIII ZR 42/20 – Monatsindex, Basisjahr, Wartefrist, Bagatellklausel (iww.de)
@@ -82,7 +84,7 @@ Die Miete ändert sich um den **Prozentsatz**, um den sich der Index verändert 
 | neue Miete | 650 € × 126,6 ÷ 122,6 = 671,2071 € | **671,20 €** (auf den Cent abgerundet) |
 | Erhöhung | 671,20 € − 650,00 € | **21,20 € pro Monat** |
 
-Runden Sie auf den Cent **ab** – so verlangen Sie nie einen Cent zu viel. Ihre eigenen Zahlen rechnet der kostenlose [Indexmiete-Rechner](indexmiete-rechner.html) aus, die VPI-Werte bis Oktober 2026 sind dort schon hinterlegt.
+Runden Sie auf den Cent **ab** – so verlangen Sie nie einen Cent zu viel. Ihre eigenen Zahlen rechnet der kostenlose [Indexmiete-Rechner](indexmiete-rechner.html) aus, die VPI-Werte bis November 2026 sind dort schon hinterlegt.
 
 ### Mindeständerung im Vertrag
 
@@ -90,7 +92,7 @@ Viele Verträge erlauben eine Anpassung erst, wenn sich der Index um einen besti
 
 ## VPI-Werte 2025 und 2026 {#vpi}
 
-Verbraucherpreisindex für Deutschland, Basis 2020 = 100, Monatswerte des Statistischen Bundesamts (Stand 11.11.2026):
+Verbraucherpreisindex für Deutschland, Basis 2020 = 100, Monatswerte des Statistischen Bundesamts (Stand 10.12.2026):
 
 | Monat | 2025 | 2026 |
 |---|---|---|
@@ -103,8 +105,8 @@ Verbraucherpreisindex für Deutschland, Basis 2020 = 100, Monatswerte des Statis
 | Juli | 122,2 | 125,6 |
 | August | 122,3 | 125,8 |
 | September | 122,6 | 126,6 |
-| Oktober | 123,0 | 126,4 |
-| November | 122,7 | – |
+| Oktober | 123,0 | 126,5 |
+| November | 122,7 | 125,9 |
 | Dezember | 122,7 | – |
 
 Neue Monatswerte veröffentlicht das Statistische Bundesamt in der Regel zwischen dem 10. und 16. des Folgemonats (eine erste Schätzung schon zum Monatsende); wir tragen sie hier und im Rechner nach. Prüfen Sie vor dem Versand immer den aktuellen Stand auf der [Themenseite Verbraucherpreisindex](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) des Statistischen Bundesamts; ältere Monate ab 2021 stehen im Rechner.
@@ -130,13 +132,13 @@ Im Beispiel gilt die Miete seit 01.11.2025; das Jahr ist am 31.10.2026 abgelaufe
 
 ## Index gesunken? {#senkung}
 
-Die Indexmiete wirkt in beide Richtungen. Sinkt der Index, kann der Mieter eine entsprechende Senkung verlangen – ebenfalls per Erklärung in Textform, mit Wirkung ab dem übernächsten Monat. Eine Erhöhung ist dann ausgeschlossen. Seit 2021 lag der Index jeden Monat über dem Wert des Vorjahresmonats; von einem Monat auf den nächsten ist er aber schon gesunken, etwa von Oktober auf November 2025 (123,0 → 122,7) und zuletzt von September auf Oktober 2026 (126,6 → 126,4).
+Die Indexmiete wirkt in beide Richtungen. Sinkt der Index, kann der Mieter eine entsprechende Senkung verlangen – ebenfalls per Erklärung in Textform, mit Wirkung ab dem übernächsten Monat. Eine Erhöhung ist dann ausgeschlossen. Seit 2021 lag der Index jeden Monat über dem Wert des Vorjahresmonats. Von einem Monat auf den nächsten ist er aber schon gesunken, etwa von Oktober auf November 2025 (123,0 → 122,7). Zuletzt sank er zweimal hintereinander: von September auf Oktober 2026 (126,6 → 126,5) und von Oktober auf November 2026 (126,5 → 125,9).
 
 ## Geplant: Deckelung in angespannten Wohnungsmärkten {#deckel}
 
 Die Bundesregierung hat einen Gesetzentwurf vorgelegt, der Indexmieterhöhungen begrenzen soll (BT-Drucksache 21/6807 vom 01.07.2026). Danach soll gelten: Übersteigt die Entwicklung des Index im Zeitraum von einem Jahr **3 %**, bleibt die **Hälfte des darüber liegenden Teils** unberücksichtigt. Aus 5 % würden 4 %, aus 8 % würden 5,5 %. Gelten soll das nur in Gebieten, die die Landesregierung auf Grundlage der neuen Regel per Verordnung als angespannt bestimmt (eine Verordnung zur Mietpreisbremse allein genügt nicht), und nur, wenn die Wohnung beim Zugang der Erklärung in einem solchen Gebiet liegt.
 
-**Stand 30.11.2026:** Der Bundestag hat den Entwurf am 09.07.2026 in erster Lesung beraten und an den Rechtsausschuss überwiesen, die Anhörung fand am 14.10.2026 statt. Eine Beschlussempfehlung des Ausschusses liegt noch nicht vor, und ein Termin für die abschließende Beratung im Bundestag ist nicht bekannt. Beschlossen ist das Gesetz also nicht. Bis es in Kraft tritt und Ihr Land eine solche Verordnung erlässt, gilt § 557b BGB in der geltenden Fassung, also ohne Deckel. Ob und in welcher Form die Regel kommt, ist offen; wir aktualisieren diesen Ratgeber, sobald es Neues gibt.
+**Stand 14.12.2026:** Der Bundestag hat den Entwurf am 09.07.2026 in erster Lesung beraten und an den Rechtsausschuss überwiesen, die Anhörung fand am 14.10.2026 statt. Eine Beschlussempfehlung des Ausschusses liegt noch nicht vor, und ein Termin für die abschließende Beratung im Bundestag ist nicht bekannt. Auf der Tagesordnung der letzten Sitzungswoche des Jahres (16. bis 18.12.2026; Stand der Tagesordnung: 10.12.2026) steht der Entwurf nicht. Beschlossen ist das Gesetz also nicht. Bis es in Kraft tritt und Ihr Land eine solche Verordnung erlässt, gilt § 557b BGB in der geltenden Fassung, also ohne Deckel. Ob und in welcher Form die Regel kommt, ist offen; wir aktualisieren diesen Ratgeber, sobald es Neues gibt.
 
 ## Checkliste {#checkliste}
 
