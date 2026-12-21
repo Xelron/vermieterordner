@@ -84,7 +84,7 @@ Meist ergibt sich aus der Jahressperrfrist automatisch auch die 15-Monats-Frist:
 
 Die neue Miete muss gleich zwei Grenzen einhalten – es gilt die **niedrigere**:
 
-1. **Ortsübliche Vergleichsmiete** für Ihre Wohnung, gerechnet mit der **tatsächlichen Wohnfläche**. Eine abweichende Flächenangabe im Mietvertrag spielt keine Rolle (BGH, Urteil vom 18.11.2015, VIII ZR 266/14).
+1. **Ortsübliche Vergleichsmiete** für Ihre Wohnung, gerechnet mit der **tatsächlichen Wohnfläche**. Eine abweichende Flächenangabe im Mietvertrag spielt keine Rolle (BGH, Urteil vom 18.11.2015, VIII ZR 266/14). Wie Sie die Fläche richtig messen, steht im Ratgeber [Wohnfläche berechnen](wohnflaeche-berechnen.html).
 2. **Kappungsgrenze:** Innerhalb von drei Jahren darf die Miete durch Erhöhungen nach § 558 BGB um höchstens **20 %** steigen. In Gebieten, in denen die ausreichende Versorgung mit Mietwohnungen besonders gefährdet ist, sind es **15 %**; diese Gebiete bestimmt die Landesregierung per Rechtsverordnung für jeweils höchstens fünf Jahre (§ 558 Abs. 3 BGB).
 
 So rechnen Sie die Kappungsgrenze:

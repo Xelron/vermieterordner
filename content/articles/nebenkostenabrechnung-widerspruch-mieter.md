@@ -17,7 +17,7 @@ faq:
   - q: Muss ich dem Mieter Kopien schicken, wenn er keine Zeit für einen Termin hat?
     a: Grundsätzlich nicht – geschuldet ist die Einsicht, nicht die Zusendung von Papierkopien. Ausnahmsweise kann es anders sein, wenn dem Mieter die Einsicht nicht zumutbar ist, etwa weil Sie weit entfernt wohnen (Gesetzesbegründung, BT-Drs. 20/11306, S. 99). Einfacher für beide Seiten ist meist, die Belege als Scan zu mailen.
   - q: Kann ich nach dem Widerspruch die Vorauszahlungen trotzdem erhöhen?
-    a: Eine Anpassung nach § 560 Abs. 4 BGB setzt eine formell und inhaltlich korrekte Abrechnung voraus (BGH, Urteile vom 15.05.2012, VIII ZR 245/11 und VIII ZR 246/11). Ist ein Einwand berechtigt, korrigieren Sie zuerst die Abrechnung und berechnen die neue Vorauszahlung aus dem korrigierten Ergebnis. Wie das geht, steht im Ratgeber [Nebenkosten-Vorauszahlung anpassen](nebenkosten-vorauszahlung-anpassen.html).
+    a: Eine Anpassung nach § 560 Abs. 4 BGB setzt eine formell und inhaltlich korrekte Abrechnung voraus (BGH, Urteile vom 15.05.2012, VIII ZR 245/11 und VIII ZR 246/11). Ist ein Einwand berechtigt, korrigieren Sie zuerst die Abrechnung und berechnen die neue Vorauszahlung aus dem korrigierten Ergebnis. Wie das geht, steht in unserem Ratgeber „Nebenkosten-Vorauszahlung anpassen“.
 sources:
   - title: § 556 BGB – Vereinbarungen über Betriebskosten (gesetze-im-internet.de)
     url: https://www.gesetze-im-internet.de/bgb/__556.html

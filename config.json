@@ -217,7 +217,8 @@
         "grundsteuer-umlegen",
         "nebenkosten-vorauszahlung-anpassen",
         "co2-kosten-aufteilen",
-        "nebenkostenabrechnung-widerspruch-mieter"
+        "nebenkostenabrechnung-widerspruch-mieter",
+        "wohnflaeche-berechnen"
       ],
       "photo": "heizung",
       "photo_caption": "Betriebskosten, Heizung und Warmwasser – einmal im Jahr, für jede Wohnung einzeln."
@@ -503,7 +504,8 @@
         "indexmiete-erhoehen",
         "indexmiete-rechner",
         "nebenkosten-vorauszahlung-anpassen",
-        "umlagefaehige-nebenkosten"
+        "umlagefaehige-nebenkosten",
+        "wohnflaeche-berechnen"
       ],
       "photo": "altbau",
       "photo_caption": "Einmal ausrechnen, dann schreiben: Fristen und Grenzen der Mieterhöhung.",
@@ -779,6 +781,7 @@
     "nebenkosten": "haus",
     "anlage-v": "haus",
     "indexmiete": "haus",
-    "vergleichsmiete": "altbau"
+    "vergleichsmiete": "altbau",
+    "wohnflaeche": "altbau"
   }
 }

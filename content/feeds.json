@@ -1726,5 +1726,110 @@
    "h2": "Nicht umlagefähig",
    "sub": "Beispiel: Nachzahlung 186,40 € → 97,70 €"
   }
+ },
+ {
+  "id": "pin-115",
+  "board": "Vermieten leicht gemacht",
+  "title": "Wohnfläche berechnen: So geht’s nach der Wohnflächenverordnung",
+  "description": "Lichte Maße ab Putz messen, Einbauschränke mitzählen, Dachschrägen und Balkon anteilig anrechnen, Keller weglassen: So berechnen Vermieter die Wohnfläche nach der Wohnflächenverordnung – mit Rechenbeispiel im Ratgeber.",
+  "link": "wohnflaeche-berechnen.html",
+  "image": "pins/pin-115.jpg",
+  "date": "2026-12-29T04:00:00",
+  "pin": {
+   "h1": "Wohnfläche berechnen",
+   "h2": "Die Regeln für Vermieter",
+   "sub": "Nach der Wohnflächenverordnung:",
+   "style": "list",
+   "items": [
+    "Lichte Maße ab Putz",
+    "Dachschräge anteilig",
+    "Balkon meist ein Viertel",
+    "Keller zählt nicht"
+   ]
+  }
+ },
+ {
+  "id": "pin-116",
+  "board": "Vermieten leicht gemacht",
+  "title": "Dachschräge: Wie viel zählt zur Wohnfläche?",
+  "description": "Nach der Wohnflächenverordnung zählen Flächen mit mindestens 2 m Raumhöhe voll, mit 1 bis unter 2 m zur Hälfte und unter 1 m gar nicht (§ 4 WoFlV). Teilen Sie Räume mit Dachschräge deshalb in Streifen auf. Beispiel im Ratgeber.",
+  "link": "wohnflaeche-berechnen.html#anrechnung",
+  "image": "pins/pin-116.jpg",
+  "date": "2026-12-30T04:00:00",
+  "pin": {
+   "h1": "Dachschräge?",
+   "h2": "Ab 2 m voll, 1–2 m halb",
+   "sub": "unter 1 m Raumhöhe zählt nichts · § 4 WoFlV"
+  }
+ },
+ {
+  "id": "pin-117",
+  "board": "Vermieten leicht gemacht",
+  "title": "Balkon und Terrasse: Wie viel zählt zur Wohnfläche?",
+  "description": "Balkone, Loggien, Dachgärten und Terrassen zählen nach der Wohnflächenverordnung in der Regel zu einem Viertel zur Wohnfläche, höchstens zur Hälfte (§ 4 Nr. 4 WoFlV). Bei Mietverträgen vor 2004 nach der II. Berechnungsverordnung durften sie bis zur Hälfte angerechnet werden. Mehr im Ratgeber.",
+  "link": "wohnflaeche-berechnen.html#anrechnung",
+  "image": "pins/pin-117.jpg",
+  "date": "2026-12-31T04:00:00",
+  "pin": {
+   "h1": "Balkon",
+   "h2": "zählt meist nur zu einem Viertel",
+   "sub": "höchstens zur Hälfte · § 4 Nr. 4 WoFlV"
+  }
+ },
+ {
+  "id": "pin-118",
+  "board": "Vermieten leicht gemacht",
+  "title": "Keller, Dachboden, Garage: Gehört das zur Wohnfläche?",
+  "description": "Nein. Kellerräume, Abstellräume außerhalb der Wohnung, Waschküchen, Dachböden, Heizungsräume und Garagen sind Zubehörräume und zählen nicht zur Wohnfläche (§ 2 Abs. 3 WoFlV). Was dazugehört und was nicht, lesen Sie im Ratgeber.",
+  "link": "wohnflaeche-berechnen.html#was-zaehlt",
+  "image": "pins/pin-118.jpg",
+  "date": "2027-01-01T04:00:00",
+  "pin": {
+   "h1": "Keller & Garage",
+   "h2": "zählen nicht zur Wohnfläche",
+   "sub": "Zubehörräume · § 2 Abs. 3 WoFlV"
+  }
+ },
+ {
+  "id": "pin-119",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Nebenkosten nach Fläche: Es zählt die tatsächliche Wohnfläche",
+  "description": "Verteilen Sie Nebenkosten nach Wohnfläche, zählt die tatsächliche Fläche – nicht die Zahl im Mietvertrag, auch nicht bei weniger als 10 % Abweichung (BGH, VIII ZR 220/17). Messen Sie alle Wohnungen nach denselben Regeln. Mehr im Ratgeber.",
+  "link": "wohnflaeche-berechnen.html#folgen",
+  "image": "pins/pin-119.jpg",
+  "date": "2027-01-02T04:00:00",
+  "pin": {
+   "h1": "Nebenkosten",
+   "h2": "nach der tatsächlichen Fläche",
+   "sub": "nicht nach dem Mietvertrag · BGH, VIII ZR 220/17"
+  }
+ },
+ {
+  "id": "pin-120",
+  "board": "Vermieten leicht gemacht",
+  "title": "Wohnung mehr als 10 % kleiner als im Mietvertrag: Mieter kann mindern",
+  "description": "Ist die Wohnung mehr als 10 % kleiner als im Mietvertrag vereinbart, ist das in der Regel ein Mangel – der Mieter kann im Verhältnis der gesamten Abweichung mindern, auch bei einer „ca.“-Angabe (BGH, VIII ZR 295/03 und VIII ZR 144/09). Deshalb vor dem Vertrag nachmessen. Mehr im Ratgeber.",
+  "link": "wohnflaeche-berechnen.html#folgen",
+  "image": "pins/pin-120.jpg",
+  "date": "2027-01-03T04:00:00",
+  "pin": {
+   "h1": "Mehr als 10 % kleiner?",
+   "h2": "Dann kann der Mieter mindern",
+   "sub": "auch bei „ca.“ · BGH, VIII ZR 144/09"
+  }
+ },
+ {
+  "id": "pin-121",
+  "board": "Vermieten leicht gemacht",
+  "title": "Rechenbeispiel: 59,56 m² gemessen, 49,70 m² Wohnfläche",
+  "description": "Dachgeschosswohnung mit Schornstein, Dachschräge und Balkon: Nach der Wohnflächenverordnung bleiben von 59,56 m² gemessener Fläche 49,70 m² Wohnfläche. Die Rechnung Raum für Raum finden Sie im Ratgeber.",
+  "link": "wohnflaeche-berechnen.html#beispiel",
+  "image": "pins/pin-121.jpg",
+  "date": "2027-01-04T04:00:00",
+  "pin": {
+   "h1": "59,56 m² gemessen",
+   "h2": "49,70 m² Wohnfläche",
+   "sub": "Dachschräge, Schornstein, Balkon – Beispiel"
+  }
  }
 ]

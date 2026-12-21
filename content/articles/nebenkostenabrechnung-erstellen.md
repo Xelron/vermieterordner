@@ -47,7 +47,7 @@ Zwei häufige Fehler:
 
 ## Schritt 3: Umlageschlüssel anwenden {#schluessel}
 
-Verteilt wird nach dem Schlüssel, den der Mietvertrag vorsieht. Ohne Vereinbarung gilt die Wohnfläche (§ 556a Abs. 1 BGB). Wird ein Verbrauch erfasst – Wasser mit Wohnungszählern –, verteilen Sie nach Verbrauch.
+Verteilt wird nach dem Schlüssel, den der Mietvertrag vorsieht. Ohne Vereinbarung gilt die Wohnfläche (§ 556a Abs. 1 BGB) – und zwar die tatsächliche; wie Sie sie richtig messen, steht im Ratgeber [Wohnfläche berechnen](wohnflaeche-berechnen.html). Wird ein Verbrauch erfasst – Wasser mit Wohnungszählern –, verteilen Sie nach Verbrauch.
 
 **Beispiel:** Ein Haus mit drei Wohnungen und 230 m² Gesamtwohnfläche. Familie Schmidt wohnt das ganze Jahr in 85 m² mit drei Personen und hat 98 m³ Wasser verbraucht.
 
