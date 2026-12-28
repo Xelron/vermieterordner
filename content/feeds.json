@@ -1831,5 +1831,103 @@
    "h2": "49,70 m² Wohnfläche",
    "sub": "Dachschräge, Schornstein, Balkon – Beispiel"
   }
+ },
+ {
+  "id": "pin-122",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Fernablesbare Zähler: Seit 01.01.2027 grundsätzlich Pflicht",
+  "description": "Heizkostenverteiler, Wärmezähler und Warmwasserzähler müssen seit dem 01.01.2027 grundsätzlich fernablesbar sein – auch ältere Geräte, die bis zum 01.12.2021 eingebaut wurden (§ 5 Abs. 3 HeizkostenV). Was Vermieter jetzt tun müssen, steht im Ratgeber.",
+  "link": "fernablesbare-zaehler-heizkosten.html#frist",
+  "image": "pins/pin-122.jpg",
+  "date": "2027-01-05T04:00:00",
+  "pin": {
+   "h1": "Fernablesbare Zähler",
+   "h2": "seit 01.01.2027 Pflicht",
+   "sub": "Heizkostenverteiler · Wärme- und Warmwasserzähler"
+  }
+ },
+ {
+  "id": "pin-123",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Ohne fernablesbare Zähler: Mieter darf Heizkosten um 3 % kürzen",
+  "description": "Fehlt die vorgeschriebene fernablesbare Ausstattung, darf der Mieter seinen Anteil an den Heiz- und Warmwasserkosten um 3 % kürzen (§ 12 Abs. 1 S. 2 HeizkostenV). Fehlen außerdem Pflichtangaben nach § 6a in der Abrechnung, kommen weitere 3 % dazu. Beispiel im Ratgeber.",
+  "link": "fernablesbare-zaehler-heizkosten.html#kuerzung",
+  "image": "pins/pin-123.jpg",
+  "date": "2027-01-06T04:00:00",
+  "pin": {
+   "h1": "Nicht fernablesbar?",
+   "h2": "Mieter kürzt um 3 %",
+   "sub": "§ 12 Abs. 1 HeizkostenV"
+  }
+ },
+ {
+  "id": "pin-124",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Monatliche Verbrauchsinformation: Was drinstehen muss",
+  "description": "Mit fernablesbaren Geräten müssen Mieter jeden Monat ihren Verbrauch in kWh bekommen – mit Vergleich zum Vormonat, zum Vorjahresmonat und zu einem Durchschnittsnutzer (§ 6a HeizkostenV). Wie Sie das zustellen, steht im Ratgeber.",
+  "link": "fernablesbare-zaehler-heizkosten.html#monatlich",
+  "image": "pins/pin-124.jpg",
+  "date": "2027-01-07T04:00:00",
+  "pin": {
+   "h1": "Jeden Monat",
+   "h2": "Verbrauch in kWh an den Mieter",
+   "sub": "mit Vergleichswerten · § 6a HeizkostenV"
+  }
+ },
+ {
+  "id": "pin-125",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Funkablesung im Treppenhaus: Gilt das als fernablesbar?",
+  "description": "Ja. Fernablesbar ist ein Gerät, wenn es ohne Zugang zu den Wohnungen abgelesen werden kann. Nach der Begründung der Heizkostenverordnung genügen auch Walk-by- und Drive-by-Systeme. Mehr im Ratgeber.",
+  "link": "fernablesbare-zaehler-heizkosten.html#frist",
+  "image": "pins/pin-125.jpg",
+  "date": "2027-01-08T04:00:00",
+  "pin": {
+   "h1": "Funk im Treppenhaus?",
+   "h2": "Gilt als fernablesbar",
+   "sub": "ohne Zugang zu den Wohnungen"
+  }
+ },
+ {
+  "id": "pin-126",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Kürzungsrechte bei der Heizkostenabrechnung: 15 %, 3 % und 3 %",
+  "description": "15 % bei nicht verbrauchsabhängiger Abrechnung, 3 % ohne fernablesbare Geräte, 3 % bei fehlenden Informationen nach § 6a – mehrere Kürzungsrechte summieren sich (§ 12 HeizkostenV). Übersicht im Ratgeber.",
+  "link": "fernablesbare-zaehler-heizkosten.html#kuerzung",
+  "image": "pins/pin-126.jpg",
+  "date": "2027-01-09T04:00:00",
+  "pin": {
+   "h1": "15 % · 3 % · 3 %",
+   "h2": "Kürzungsrechte bei Heizkosten",
+   "sub": "§ 12 HeizkostenV · sie summieren sich"
+  }
+ },
+ {
+  "id": "pin-127",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Zähler mieten? Erst die Mieter fragen",
+  "description": "Wollen Sie Erfassungsgeräte neu mieten, müssen Sie das den Mietern vorher mit den Kosten mitteilen. Widerspricht die Mehrheit binnen eines Monats, ist die Anmietung unzulässig (§ 4 Abs. 2 HeizkostenV). Mehr im Ratgeber.",
+  "link": "fernablesbare-zaehler-heizkosten.html#kosten",
+  "image": "pins/pin-127.jpg",
+  "date": "2027-01-10T04:00:00",
+  "pin": {
+   "h1": "Zähler mieten?",
+   "h2": "Erst ankündigen",
+   "sub": "Widerspruch der Mehrheit binnen 1 Monat"
+  }
+ },
+ {
+  "id": "pin-128",
+  "board": "Nebenkostenabrechnung Tipps",
+  "title": "Pflichtangaben in der Heizkostenabrechnung nach § 6a",
+  "description": "Energieträger, Steuern und Abgaben, Entgelte für Geräte und Abrechnung, Kontakt zu Verbraucherstellen, Vergleich mit dem Durchschnittsnutzer, grafischer Vorjahresvergleich – bei Vermietung als Unternehmer auch ein Hinweis auf Streitbeilegung: Diese Angaben gehören in die Heizkostenabrechnung (§ 6a Abs. 3 HeizkostenV). Liste im Ratgeber.",
+  "link": "fernablesbare-zaehler-heizkosten.html#abrechnung",
+  "image": "pins/pin-128.jpg",
+  "date": "2027-01-11T04:00:00",
+  "pin": {
+   "h1": "Pflichtangaben",
+   "h2": "in der Heizkostenabrechnung",
+   "sub": "§ 6a Abs. 3 HeizkostenV"
+  }
  }
 ]

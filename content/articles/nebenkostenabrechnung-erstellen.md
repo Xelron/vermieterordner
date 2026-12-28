@@ -2,7 +2,7 @@
 title: Nebenkostenabrechnung erstellen – Schritt für Schritt mit Beispiel
 description: Nebenkostenabrechnung erstellen in 7 Schritten: Belege, Umlageschlüssel, Leerstand, Mieterwechsel, Heizkosten – mit durchgerechnetem Beispiel.
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-28
 seo_title: "Nebenkostenabrechnung erstellen: Anleitung mit Beispiel"
 eyebrow: Ratgeber · Stand 2026
 answer: Sie sammeln alle Rechnungen des Abrechnungszeitraums, ordnen jede einer Kostenart nach § 2 BetrKV zu und verteilen sie nach dem vereinbarten Schlüssel auf die Mieter. Heizung und Warmwasser verteilen Sie nach der Heizkostenverordnung. Am Ende ziehen Sie die Vorauszahlungen ab und schicken jedem Mieter ein Schreiben mit **Gesamtkosten, Schlüssel, seinem Anteil und den Vorauszahlungen**.
@@ -11,7 +11,7 @@ card_text: Von den Belegen bis zum fertigen Schreiben – mit durchgerechnetem B
 llms: Anleitung Nebenkostenabrechnung für private Vermieter in 7 Schritten mit Rechenbeispiel (Wohnfläche, Personentage, Wasserverbrauch, Heizkosten 70/30), Leerstand trägt der Vermieter, Mieterwechsel zeitanteilig mit Zwischenablesung (§ 9b HeizkostenV), formelle Mindestangaben.
 faq:
   - q: Brauche ich für die Heizkosten einen Messdienst?
-    a: Nicht zwingend. Die Heizkostenverordnung verlangt, dass der Verbrauch erfasst und die Kosten zu 50–70 % nach Verbrauch verteilt werden. Haben Sie Heizkostenverteiler oder Wärmezähler, die Sie selbst ablesen, können Sie selbst rechnen. Achtung: Nicht fernablesbare Geräte müssen bis 31.12.2026 nachgerüstet werden, sonst darf der Mieter um 3 % kürzen. Viele Häuser nutzen einen Messdienst, der die Heizkostenabrechnung fertig liefert – dann übernehmen Sie dessen Beträge.
+    a: Nicht zwingend. Die Heizkostenverordnung verlangt, dass der Verbrauch erfasst und die Kosten zu 50–70 % nach Verbrauch verteilt werden. Haben Sie Heizkostenverteiler oder Wärmezähler, die Sie selbst ablesen, können Sie selbst rechnen. Achtung: Ab dem 01.01.2027 müssen grundsätzlich alle Geräte fernablesbar sein, sonst darf der Mieter um 3 % kürzen. Mit fernablesbaren Geräten müssen Sie den Mietern außerdem jeden Monat ihren Verbrauch mitteilen. Viele Häuser nutzen einen Messdienst, der die Heizkostenabrechnung fertig liefert – dann übernehmen Sie dessen Beträge.
   - q: Muss ich die Belege mitschicken?
     a: Nein. Der Mieter kann aber verlangen, die Belege einzusehen. Sie dürfen sie auch elektronisch bereitstellen, etwa als PDF.
   - q: Was ist, wenn ich selbst im Haus wohne?
